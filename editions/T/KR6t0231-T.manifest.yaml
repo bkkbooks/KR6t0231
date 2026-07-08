@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0231/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0231/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0231_001-T.yaml, hash: 'sha256:ef93a72c025148466c4888ba5de31c9f591b909e0b64aadd63328fb8462af9c0'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0231_001-T.markers.yaml, hash: 'sha256:e035038b3ac228c37e7b5c2816fe02947bf16949a88e9154d429f023bb75382b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1184
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0231_T_001-0052b04.h.1
+    span:
+    - body
+    - 0
+    - 1184
+  label: 眞言三密修行問答
+  type: section
+  level: 2
+metadata:
+  title: 眞言三密修行問答
+  identifiers:
+    krp: KR6t0231
+    canon: T
+    vol: '79'
+    'no': '2525'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0231.xml
+  edition:
+    short: T
+hash: sha256:f081653e8637ea77d09d6b5624e2f4ef16487f36536401447e86dd99efc6e48b
